@@ -8,4 +8,4 @@ Delta is a new Software-Defined Network (SDN) security evaluation framework with
 
 Delta code is coming soon. 
 
-If you are interested in contributing to Delta, please send an email with your name, company/affiliation, and your interest to [delta_info@community.opensourcesdn.org](delta_info@community.opensourcesdn.org)
+If you are interested in contributing to Delta, please send an email with your name, company/affiliation, and your interest to [delta@community.opensourcesdn.org](delta@community.opensourcesdn.org)
